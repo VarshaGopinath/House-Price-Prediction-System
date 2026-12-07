@@ -1,0 +1,5 @@
+Model: Linear Regression
+Rows used: 600
+Mean Absolute Error (MAE): Rs. 545,178.51
+Root Mean Squared Error (RMSE): Rs. 711,703.15
+R-squared (R2): 0.9780
